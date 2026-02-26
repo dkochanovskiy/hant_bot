@@ -1,0 +1,36 @@
+{
+  "users": [
+    {
+      "id": 1,
+      "phone_number": "+79991234567",
+      "name": "Иван Иванов",
+      "registration_date": "2024-01-15",
+      "status": "active",
+      "yandex_pro_registered": true
+    },
+    {
+      "id": 2,
+      "phone_number": "+79528061602",
+      "name": "Иван Иванов",
+      "registration_date": "2024-01-15",
+      "status": "active",
+      "yandex_pro_registered": true
+    },
+    {
+      "id": 3,
+      "phone_number": "+79271702514",
+      "name": "Иван Иванов",
+      "registration_date": "2024-01-15",
+      "status": "active",
+      "yandex_pro_registered": true
+    },
+    {
+      "id": 4,
+      "phone_number": "+79603353996",
+      "name": "Иван Иванов",
+      "registration_date": "2024-01-15",
+      "status": "active",
+      "yandex_pro_registered": true
+    }
+  ]
+}
